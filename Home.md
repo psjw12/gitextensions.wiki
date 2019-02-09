@@ -13,7 +13,7 @@ If you wish to contribute to the project, please familiarise yourself with the f
 * When creating new Forms/Controls, take care of scalability and resisability (use layout managers).
 
 ## Committing
-You pull-request should contain a single functional self-contained change, that can be easily reasoned about and that can be reverted, if necessary.
+Your pull-request should contain a single functional self-contained change, that can be easily reasoned about and that can be reverted, if necessary.
 On occasion a pull-request may contain additional non-functional commits which are necessary for or complimentary to the change. E.g.
 
     commit1: update packages (non functional)
