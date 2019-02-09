@@ -4,7 +4,7 @@ Before [v2.51.02] these tools were bundled into the installer and installed when
 Whilst this approach had certain benefits - the installer was self contained, it brought a number of issues. 
 For example, our release cadence is slower than of git's, so our users quite often may be stuck on old version of git and wouldn't know how to update it. A lot of users never used Kdiff3, which we bundled, and preferred to use a different diff tool.
 
-Below is the list of our dependencies - those you must have in order to GitExtensions, and thing you may choose to install.
+Below is the list of our dependencies - those you must have in order to use GitExtensions and those you may choose to install.
 
 # Required Dependencies
 
